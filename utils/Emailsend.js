@@ -24,6 +24,7 @@ export const sendEmail = async (Orders) => {
       <p><b>Email:</b> ${Orders.email}</p>
       <p><b>Date:</b> ${Orders.date}</p>
       <p><b>Packages:</b> ${Orders.packages}</p>
+       <p><b>Message:</b> ${Orders.Massages}</p>
       <br/>
       <table cellpadding="0" cellspacing="0" border="0">
     <tr>
