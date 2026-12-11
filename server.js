@@ -21,6 +21,12 @@ connectdb()
 
 app.use("/api/orders", ordersRoutes);
 
+const fun1 = ("/health", (req,res) => {|
+   res.status(200).json({message: "server health is good !"})
+
+})
+
+fun1();
 
 
 const PORT = process.env.PORT || 5000
